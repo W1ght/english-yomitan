@@ -23,6 +23,7 @@
 | `freq-wordfreq.zip` | wordfreq | [wordfreq 3.1](https://github.com/rspeer/wordfreq)：维基、Reddit、Twitter、新闻、字幕、图书等多源合成 | **综合常用度，只留一本就选它** |
 | `freq-opensubtitles2018.zip` | OpenSubtitles2018 | 影视字幕，约 7.5 亿词（[FrequencyWords](https://github.com/hermitdave/FrequencyWords)） | 口语 |
 | `freq-subtlexuk.zip` | SUBTLEXuk | 英剧字幕 | 英式口语 |
+| `freq-subtlexus.zip` | SUBTLEXus | 美剧字幕（Ken 原版，未修改） | 美式口语 |
 | `freq-bnc.zip` | BNC | 英国国家语料库，1 亿词，含 in spite of 这类多词单位（[Kilgarriff 词表](https://www.kilgarriff.co.uk/bnc-readme.html)） | 英式书面 |
 | `freq-google-books.zip` | Ngram | Google 图书 | 书面 |
 | `freq-google-web.zip` | Web | Google 网页语料（⅓ Million Most Frequent English Words on the Web） | 网络 |
