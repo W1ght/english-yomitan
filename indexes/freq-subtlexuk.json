@@ -1,0 +1,13 @@
+{
+  "title": "SUBTLEXuk",
+  "revision": "2026-12-07+u20261213",
+  "format": 3,
+  "author": "Ken",
+  "description": "English rank-based frequency dictionary generated from SUBTLEXuk；Fushi 修订 2026-12-07；原语料把撇号拆开，can't / won't 无法还原；本语料按 ca/wo/sha + n't 切词，can't / won't / shan't 取 ca / wo / sha 的排名，I'm 取 m 的排名；语料拆了撇号、无法直接还原的 49 条缩约形按 wordfreq 频率折算到本表排名（本表与 wordfreq 的缩约形频率偏移 +0.40 已校正），显示为「≈排名（估）」；补 566 条弯撇号（’）写法，供不做撇号归一化的 Yomitan 匹配",
+  "sourceLanguage": "en",
+  "targetLanguage": "en",
+  "frequencyMode": "rank-based",
+  "isUpdatable": true,
+  "indexUrl": "https://raw.githubusercontent.com/W1ght/english-yomitan/main/indexes/freq-subtlexuk.json",
+  "downloadUrl": "https://github.com/W1ght/english-yomitan/releases/latest/download/freq-subtlexuk.zip"
+}

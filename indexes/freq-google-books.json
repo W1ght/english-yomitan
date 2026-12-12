@@ -1,0 +1,13 @@
+{
+  "title": "Ngram",
+  "revision": "2026-12-07+u20261213",
+  "format": 3,
+  "author": "Ken",
+  "description": "frequencies from the Google Books Ngram dataset；Fushi 修订 2026-12-07；原语料把撇号拆开，can't / won't 无法还原；语料拆了撇号、无法直接还原的 53 条缩约形按 wordfreq 频率折算到本表排名（本表与 wordfreq 的缩约形频率偏移 +0.00 已校正），显示为「≈排名（估）」；补 53 条弯撇号（’）写法，供不做撇号归一化的 Yomitan 匹配",
+  "sourceLanguage": "en",
+  "targetLanguage": "en",
+  "frequencyMode": "rank-based",
+  "isUpdatable": true,
+  "indexUrl": "https://raw.githubusercontent.com/W1ght/english-yomitan/main/indexes/freq-google-books.json",
+  "downloadUrl": "https://github.com/W1ght/english-yomitan/releases/latest/download/freq-google-books.zip"
+}

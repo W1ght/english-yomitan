@@ -1,0 +1,15 @@
+{
+  "title": "OpenSubtitles2018",
+  "revision": "2026-12-07+u20261213",
+  "format": 3,
+  "author": "Fushi 自制",
+  "description": "OpenSubtitles 2018 英语字幕词频（约 7.5 亿词），保留出现 ≥5 次的词，语料把撇号拆开，n't 系缩约形取词干排名（共 16 条），I'm / can't / won't 无法还原；语料拆了撇号、无法直接还原的 37 条缩约形按 wordfreq 频率折算到本表排名（本表与 wordfreq 的缩约形频率偏移 +0.65 已校正），显示为「≈排名（估）」；补 5654 条弯撇号（’）写法，供不做撇号归一化的 Yomitan 匹配",
+  "attribution": "hermitdave/FrequencyWords（OpenSubtitles 2018, opus.nlpl.eu），CC BY-SA 4.0",
+  "url": "https://github.com/hermitdave/FrequencyWords",
+  "sourceLanguage": "en",
+  "targetLanguage": "en",
+  "frequencyMode": "rank-based",
+  "isUpdatable": true,
+  "indexUrl": "https://raw.githubusercontent.com/W1ght/english-yomitan/main/indexes/freq-opensubtitles2018.json",
+  "downloadUrl": "https://github.com/W1ght/english-yomitan/releases/latest/download/freq-opensubtitles2018.zip"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Brown",
+  "revision": "2026-12-07+u20261213",
+  "format": 3,
+  "author": "Ken",
+  "description": "Brown Corpus list, Brown University Standard Corpus of Present-Day American English；Fushi 修订 2026-12-07：删除 2034 条脏条目（被 Excel 转成日期的词、截断的连字符残片），补 15 条 n't 缩约形（取词干排名）；语料拆了撇号、无法直接还原的 38 条缩约形按 wordfreq 频率折算到本表排名（本表与 wordfreq 的缩约形频率偏移 -1.16 已校正），显示为「≈排名（估）」；补 53 条弯撇号（’）写法，供不做撇号归一化的 Yomitan 匹配",
+  "sourceLanguage": "en",
+  "targetLanguage": "en",
+  "frequencyMode": "rank-based",
+  "isUpdatable": true,
+  "indexUrl": "https://raw.githubusercontent.com/W1ght/english-yomitan/main/indexes/freq-brown.json",
+  "downloadUrl": "https://github.com/W1ght/english-yomitan/releases/latest/download/freq-brown.zip"
+}

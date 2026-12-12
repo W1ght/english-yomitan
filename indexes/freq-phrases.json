@@ -1,0 +1,15 @@
+{
+  "title": "Ngram 短语",
+  "revision": "2026-12-07+u20261213",
+  "format": 3,
+  "author": "Fushi 自制",
+  "description": "OALD10 多词词头（习语、固定搭配、短语动词）在 Google Books Ngram（en-2019，2010–2019 年，忽略大小写）中的频率，换算成与单词 Ngram 词频（15_Freq）同一标尺的等效排名，显示为「≈排名」。短语动词按全部屈折形合计；somebody / something 用通配符取前 10 种填充合计；/ 分隔的可选写法合计；括号内可省略部分去掉；超过 5 词的按 n-gram 链式估算；查不到的词头不收。；补 36 条弯撇号（’）写法，供不做撇号归一化的 Yomitan 匹配；补 23987 条重定向目标写法（如 OALD 的 look-forward-to），让查到的短语词条也挂上词频",
+  "attribution": "Google Books Ngram Viewer (books.google.com/ngrams)",
+  "url": "https://books.google.com/ngrams",
+  "sourceLanguage": "en",
+  "targetLanguage": "en",
+  "frequencyMode": "rank-based",
+  "isUpdatable": true,
+  "indexUrl": "https://raw.githubusercontent.com/W1ght/english-yomitan/main/indexes/freq-phrases.json",
+  "downloadUrl": "https://github.com/W1ght/english-yomitan/releases/latest/download/freq-phrases.zip"
+}

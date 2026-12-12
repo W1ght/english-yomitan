@@ -1,0 +1,15 @@
+{
+  "title": "BNC",
+  "revision": "2026-12-07+u20261213",
+  "format": 3,
+  "author": "Fushi 自制",
+  "description": "British National Corpus 词频（1 亿词，90% 书面 + 10% 口语，英式），各词性合计，保留出现 ≥3 次的词，含 BNC 标注的多词单位（如 in spite of）；BNC 把 do/does/did 与 n't 拆开，don't 类无法还原，can't / won't / I'm 取 ca / wo / 'm 的排名；语料拆了撇号、无法直接还原的 45 条缩约形按 wordfreq 频率折算到本表排名（本表与 wordfreq 的缩约形频率偏移 -0.85 已校正），显示为「≈排名（估）」；补 1365 条弯撇号（’）写法，供不做撇号归一化的 Yomitan 匹配",
+  "attribution": "Adam Kilgarriff, BNC word frequency lists (all.num)",
+  "url": "https://www.kilgarriff.co.uk/bnc-readme.html",
+  "sourceLanguage": "en",
+  "targetLanguage": "en",
+  "frequencyMode": "rank-based",
+  "isUpdatable": true,
+  "indexUrl": "https://raw.githubusercontent.com/W1ght/english-yomitan/main/indexes/freq-bnc.json",
+  "downloadUrl": "https://github.com/W1ght/english-yomitan/releases/latest/download/freq-bnc.zip"
+}

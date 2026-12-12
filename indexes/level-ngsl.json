@@ -1,0 +1,15 @@
+{
+  "title": "NGSL 分级",
+  "revision": "2026-12-08+u20261213",
+  "format": 3,
+  "frequencyMode": "rank-based",
+  "author": "Browne, Culligan & Phillips（Fushi 转换）",
+  "url": "https://www.newgeneralservicelist.com/",
+  "attribution": "New General Service List 1.2 / NAWL 1.2 / TOEIC Service List 1.2 / Business Service List 1.20, Browne, C., Culligan, B. & Phillips, J., CC BY-SA 4.0 https://www.newgeneralservicelist.com/",
+  "sourceLanguage": "en",
+  "targetLanguage": "en",
+  "description": "NGSL 系列词表：NGSL（约 2800 个基础核心词，覆盖一般文本约 92%）、NAWL（学术）、TSL（托业）、BSL（商务）、NGSL 补充词（星期、月份、数字等）。数值：NGSL 1～2809 按 SFI 排名；补充 2900；NAWL 3000+；TSL 5000+；BSL 7000+；屈折形显示「（原形）」。许可 CC BY-SA 4.0。",
+  "isUpdatable": true,
+  "indexUrl": "https://raw.githubusercontent.com/W1ght/english-yomitan/main/indexes/level-ngsl.json",
+  "downloadUrl": "https://github.com/W1ght/english-yomitan/releases/latest/download/level-ngsl.zip"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "考试分级",
+  "revision": "2026-12-08+u20261213",
+  "format": 3,
+  "frequencyMode": "rank-based",
+  "author": "skywind3000（Fushi 转换）",
+  "url": "https://github.com/skywind3000/ECDICT",
+  "attribution": "ECDICT by skywind3000 (MIT License) https://github.com/skywind3000/ECDICT",
+  "sourceLanguage": "en",
+  "targetLanguage": "en",
+  "description": "该词出现在哪些考试词表里（ECDICT 标注）：中考、高考、四级、六级、考研、雅思、托福、GRE。数值是最早出现的考试级别（1=中考 … 8=GRE），越小越基础；显示全部考试名。",
+  "isUpdatable": true,
+  "indexUrl": "https://raw.githubusercontent.com/W1ght/english-yomitan/main/indexes/level-exam.json",
+  "downloadUrl": "https://github.com/W1ght/english-yomitan/releases/latest/download/level-exam.zip"
+}

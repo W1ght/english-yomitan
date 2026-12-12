@@ -1,0 +1,15 @@
+{
+  "title": "ECDICT 简明英汉",
+  "revision": "2026-12-08+u20261213",
+  "format": 3,
+  "sequenced": false,
+  "author": "skywind3000（Fushi 转换）",
+  "url": "https://github.com/skywind3000/ECDICT",
+  "attribution": "ECDICT by skywind3000 (MIT License) https://github.com/skywind3000/ECDICT",
+  "sourceLanguage": "en",
+  "targetLanguage": "zh",
+  "description": "ECDICT 开源英汉词典（约 77 万条，含大量专业词、短语、专有名词）的 Yomitan 版：音标、分词性中文释义、词形变化；柯林斯星级、牛津 3000、中考～GRE 考试范围做成标签；按词性补齐 rules 让屈折形能还原命中；补弯撇号写法。",
+  "isUpdatable": true,
+  "indexUrl": "https://raw.githubusercontent.com/W1ght/english-yomitan/main/indexes/ecdict-en-zh.json",
+  "downloadUrl": "https://github.com/W1ght/english-yomitan/releases/latest/download/ecdict-en-zh.zip"
+}

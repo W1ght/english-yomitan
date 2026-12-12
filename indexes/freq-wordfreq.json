@@ -1,0 +1,15 @@
+{
+  "title": "wordfreq",
+  "revision": "2026-12-07+u20261213",
+  "format": 3,
+  "author": "Fushi 自制",
+  "description": "wordfreq 3.1 英语综合词频（Wikipedia、Reddit、Twitter、新闻、OpenSubtitles、Google Books 等，数据截至约 2021 年）；补 18727 条弯撇号（’）写法，供不做撇号归一化的 Yomitan 匹配",
+  "attribution": "Robyn Speer, wordfreq 3.1.1, CC BY-SA 4.0",
+  "url": "https://github.com/rspeer/wordfreq",
+  "sourceLanguage": "en",
+  "targetLanguage": "en",
+  "frequencyMode": "rank-based",
+  "isUpdatable": true,
+  "indexUrl": "https://raw.githubusercontent.com/W1ght/english-yomitan/main/indexes/freq-wordfreq.json",
+  "downloadUrl": "https://github.com/W1ght/english-yomitan/releases/latest/download/freq-wordfreq.zip"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "wty-en-zh",
+  "format": 3,
+  "revision": "2026.10.22+fushi20261208+u20261213",
+  "sequenced": true,
+  "author": "wty contributors",
+  "url": "https://github.com/yomidevs/wiktionary-to-yomitan",
+  "description": "Dictionaries for various language pairs generated from Wiktionary data, via Kaikki and wty.（Fushi 清理 2026-12-08：去掉古旧 / 拼错 / 网络 / 方言 / 罕见目标等噪声重定向 1392 处；生僻短词 842 条改为仅原形匹配）",
+  "attribution": "https://kaikki.org/",
+  "sourceLanguage": "en",
+  "targetLanguage": "zh",
+  "isUpdatable": true,
+  "indexUrl": "https://raw.githubusercontent.com/W1ght/english-yomitan/main/indexes/wty-en-zh-cleaned.json",
+  "downloadUrl": "https://github.com/W1ght/english-yomitan/releases/latest/download/wty-en-zh-cleaned.zip"
+}

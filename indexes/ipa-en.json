@@ -1,0 +1,14 @@
+{
+  "title": "英语 IPA 读音",
+  "revision": "2026-12-08+u20261213",
+  "format": 3,
+  "author": "open-dict-data/ipa-dict（Fushi 转换）",
+  "url": "https://github.com/open-dict-data/ipa-dict",
+  "attribution": "ipa-dict (MIT License) https://github.com/open-dict-data/ipa-dict ; en_US 源自 CMUdict",
+  "sourceLanguage": "en",
+  "targetLanguage": "en",
+  "description": "英语单词的 IPA 音标（英音 en_UK 约 6.5 万词、美音 en_US 约 12.6 万词），同一读音英美共用时标两个标签。",
+  "isUpdatable": true,
+  "indexUrl": "https://raw.githubusercontent.com/W1ght/english-yomitan/main/indexes/ipa-en.json",
+  "downloadUrl": "https://github.com/W1ght/english-yomitan/releases/latest/download/ipa-en.zip"
+}
