@@ -34,6 +34,7 @@ FIVE_SRC = [  # (img substring, source name, speaker)
     ("snd_uk", "Merriam-Webster", "UK"), ("snd_us", "Merriam-Webster", "US"),
     ("VUS", "Vocabulary.com", "US"),
 ]
+ENGLISH_LABELS = {"English", "Scottish", "British", "Brit", "Irish", "Welsh English", "Australian", "Canadian"}
 FOREIGN = re.compile(r"^audio/(?!en_)[a-z]{2}_")
 
 SCHEMA = """
@@ -64,7 +65,7 @@ def collins_links():
         if v.startswith(b"@@@") or b"sound://" not in v:
             continue
         tree = lhtml.fromstring(re.sub(rb"<svg.*?</svg>", b"", v, flags=re.S).decode("utf-8", "replace"))
-        hw, ipa, us = None, "", False
+        hw, ipa, us, foreign = None, "", False, False
         for el in tree.iter():
             if not isinstance(el.tag, str):
                 continue
@@ -72,16 +73,20 @@ def collins_links():
             if tag in ("hw", "infl"):
                 hw = clean_hw((el.text or "") if tag == "infl" else el.text_content())
                 ipa = ""
-                us = False
+                us = foreign = False
             elif tag == "pronunit":
-                us = False
-            elif tag == "lblang":
-                us = el.text_content().strip() == "US"
+                us = foreign = False
+            elif tag in ("lblang", "lbgramdesc"):
+                t = el.text_content().strip()
+                if re.search(r"\bUS\b|\bAmer", t):
+                    us = True
+                elif tag == "lblang" and t not in ENGLISH_LABELS:
+                    foreign = True  # French / German ... pronunciation of a loan word or name
             elif tag == "pron":
                 ipa = re.sub(r"\s+", " ", el.text or "").strip()
             elif el.tag == "a" and (el.get("href") or "").startswith("sound://") and hw:
                 f = el.get("href")[8:]
-                if FOREIGN.match(f):
+                if FOREIGN.match(f) or foreign:
                     continue
                 if us:
                     CED_US.add(f.split("/")[-1].rsplit(".", 1)[0])
