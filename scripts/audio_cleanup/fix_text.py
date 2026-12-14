@@ -6,7 +6,7 @@ n = {}
 # 1. OALD headwords glued with the syllable dots: thea·bove -> the above
 def unglue(e):
     m = re.match(r"(?i)^(the|a)(.+)$", e)
-    if e.lower().startswith("jerome kje"): return e[:9] + ". " + e[9].upper() + e[10:].replace("·", "")
+    if e.lower().startswith("jerome kje"): return e[:8] + ". " + e[8] + e[9:].replace("·", "")  # Jerome KJe·rome -> Jerome K. Jerome
     return f"{m.group(1)} {m.group(2).replace('·', '')}" if m else e.replace("·", "")
 rows = db.execute("select id, expression from entries where expression like '%·%'").fetchall()
 for i, e in rows: db.execute("update entries set expression=? where id=?", (unglue(e), i))
